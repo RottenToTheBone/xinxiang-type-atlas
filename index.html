@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#161823">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="大五人格、MBTI 完整与精简、独立主播四套测评。浏览大五人格和 16 型图鉴，读懂连续分数与四字母偏好的差别。">
+  <meta property="og:title" content="心向图谱 · 人格偏好测评">
+  <meta property="og:description" content="选择四套测评之一，或从两本图鉴和一篇科普开始了解人格。">
+  <meta property="og:image" content="https://rottentothebone.github.io/xinxiang-type-atlas/cover-masks/share.jpg">
+  <title>人格偏好测评 · 心向图谱</title>
+  <link rel="icon" type="image/png" href="favicon.png?v=signal5">
+  <link rel="stylesheet" href="style.css?v=traits9">
+  <link rel="stylesheet" href="assessment.css?v=atlas8">
+  <link rel="stylesheet" href="type-guide.css?v=atlas8">
+  <link rel="stylesheet" href="trait-guide.css?v=traits9">
+  <link rel="stylesheet" href="mask-cover.css?v=traits9">
+  <script defer src="items.js"></script>
+  <script defer src="profiles.js"></script>
+  <script defer src="stream-items.js?v=live1"></script>
+  <script defer src="stream-report.js?v=live1"></script>
+  <script defer src="scoring.js"></script>
+  <script defer src="general-assessment.js?v=traits9"></script>
+  <script defer src="creator-assessment.js?v=atlas8"></script>
+  <script defer src="big-five.js?v=traits9"></script>
+  <script defer src="creator-studio.js?v=atlas8"></script>
+  <script defer src="type-guide.js?v=atlas8"></script>
+  <script defer src="trait-guide.js?v=traits9"></script>
+  <script defer src="mask-cover.js?v=traits9"></script>
+  <script defer src="app.js?v=traits9"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <div class="wrap">
+    <header class="site-head">
+      <a class="brand" href="#home" aria-label="心向图谱首页"><span class="brand-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>心向图谱</span><small lang="en">TYPE ATLAS</small></a>
+      <nav aria-label="主导航"><a id="home-nav" href="#home">测评</a><a href="#big-five-atlas">大五图鉴</a><a id="atlas-nav" href="#atlas">16 型图鉴</a><a href="#learn">科普</a></nav>
+    </header>
+    <p id="storage-warning" class="storage-warning" role="status" hidden></p>
+    <main id="main" tabindex="-1"><noscript>请开启浏览器的 JavaScript，以便在本机答题和计算结果。</noscript></main>
+    <footer><span>心向图谱 <b>·</b> 人格偏好自测</span><div><button type="button" id="header-guide" data-action="guide">测评说明</button><button data-action="privacy" type="button">隐私说明</button><button data-action="clear" type="button" hidden>清除本机记录</button></div></footer>
+  </div>
+  <div id="layer" class="overlay" hidden>
+    <section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1">
+      <div class="dialog-head"><h2 id="dialog-title"></h2><button aria-label="关闭弹窗" data-action="close" type="button" class="close">×</button></div>
+      <div id="dialog-body"></div>
+    </section>
+  </div>
+</body>
+</html>
